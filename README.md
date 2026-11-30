@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="browser-extension/icon128.png" alt="Zephyr" width="96" height="96">
+<img src="icon128.png" alt="Zephyr" width="96" height="96">
 
 # Zephyr Download Manager
 
