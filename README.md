@@ -19,7 +19,7 @@ Multi-connection engine · queues & scheduler · browser integration · powered 
 ---
 
 ## Preview
-<img src="browser-extension/icon128.png" alt="Zephyr" width="100%" height="100%">
+<img src="preview.png" alt="Zephyr" width="100%" height="100%">
 
 ---
 
